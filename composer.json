@@ -1,0 +1,28 @@
+{
+    "name": "jhonatan/cleancode-solid-parking",
+    "description": "Projeto SOLID parking",
+    "type": "prject",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Jhonatan\\CleancodeSolidParking\\": "src/"
+        }
+    },
+    "autoload-dev": {
+    "psr-4": {
+    "App\\Tests\\": "tests/"
+    }
+    },
+    "scripts": {
+    "dump": "composer dump-autoload",
+    "lint": "vendor/bin/phpcs --standard=PSR12 src public",
+    "fix": "vendor/bin/phpcbf --standard=PSR12 src public"
+    }, 
+    "authors": [
+        {
+            "name": "jhooue",
+            "email": "pessoal.jhoue@gmail.com"
+        }
+    ],
+    "require": {}
+}
